@@ -24,4 +24,4 @@ Code 204
 
 **Response example**
 
-{ "id": 1719, "author": "Jonathan Ive", "permalink": "http://quotesondesign.com/?p=1719", "quote": "The word design is everything and nothing. The design and the product itself are inseparable." }
+`{ "id": 1719, "author": "Jonathan Ive", "permalink": "http://quotesondesign.com/?p=1719", "quote": "The word design is everything and nothing. The design and the product itself are inseparable." }`
