@@ -14,6 +14,10 @@ https://fathomless-journey-7209.herokuapp.com/introsde/storage/getPicMotivation
 
 Gets a link of a random picture from Instagram. Pictures of tags: "fitmotivation", "nordicwalking" , "nordicwalkingwa" , "fitnessquotes_".
 
+**Content type**
+
+APPLICATION_JSON
+
 **Success response**
 
 Code 200
@@ -37,6 +41,10 @@ https://fathomless-journey-7209.herokuapp.com/introsde/storage/getQuoteMotivatio
 
 Gets a random motivational quote. 
 
+**Content type**
+
+APPLICATION_JSON
+
 **Success response**
 
 Code 200
@@ -58,6 +66,10 @@ https://fathomless-journey-7209.herokuapp.com/introsde/storage/getPersonDetails
 
 Getting person details 
 
+**Content type**
+
+APPLICATION_JSON
+
 **Success response**
 
 Code 200
@@ -69,7 +81,7 @@ Code 204
 **Response example**
 
 
-### GET/Storage/updateHP/{idPerson}
+### PUT/Storage/updateHP/{idPerson}
 
 https://fathomless-journey-7209.herokuapp.com/introsde/storage/updateHP/1
 
@@ -77,6 +89,88 @@ https://fathomless-journey-7209.herokuapp.com/introsde/storage/updateHP/1
 
 Updating healthprofile measures of a person (with id=1, the only one person - user of the app)
 
+**Content type**
+
+APPLICATION_JSON
+
+**Success response**
+
+Code 200
+
+**Error response**
+
+Code 204
+
+**Body example**
+
+
+**Response example**
+
+
+### GET/Storage/getGoals
+
+https://fathomless-journey-7209.herokuapp.com/introsde/storage/getGoals
+
+**Description**
+
+Reading all the goals
+
+**Content type**
+
+APPLICATION_JSON
+
+**Success response**
+
+Code 200
+
+**Error response**
+
+Code 204
+
+**Body example**
+
+
+**Response example**
+
+
+### PUT/Storage/updateGoal
+
+https://fathomless-journey-7209.herokuapp.com/introsde/storage/updateGoal
+
+**Description**
+
+Updating the goal
+
+**Content type**
+
+APPLICATION_JSON
+
+**Success response**
+
+Code 200
+
+**Error response**
+
+Code 204
+
+**Body example**
+
+
+**Response example**
+
+
+### GET/Storage/getGoals
+
+https://fathomless-journey-7209.herokuapp.com/introsde/storage/getGoals
+
+**Description**
+
+Reading all the goals
+
+**Content type**
+
+APPLICATION_JSON
+
 **Success response**
 
 Code 200
@@ -86,9 +180,4 @@ Code 200
 Code 204
 
 **Response example**
-
-
-
-
-
 
