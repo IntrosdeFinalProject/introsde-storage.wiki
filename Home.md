@@ -80,6 +80,30 @@ Code 204
 
 **Response example**
 
+`{`
+  `"idPerson": 1,`
+  `"name": "Anastasiia",`
+  `"lastname": "Karpenko",`
+  `"birthdate": "1986/05/21",`
+  `"lifeStatus": [`
+    `{`
+      `"measure": "weight",`
+      `"value": "68"`
+    `},`
+    `{`
+      `"measure": "height",`
+      `"value": "1.74"`
+    `},`
+    `{`
+      `"measure": "steps",`
+      `"value": "3000"`
+    `},`
+    `{`
+      `"measure": "water",`
+      `"value": "8"`
+    `}`
+  `]`
+`}`
 
 ### PUT/Storage/updateHP/{idPerson}
 
@@ -103,9 +127,37 @@ Code 204
 
 **Body example**
 
+` {`
+      `"measureName": "steps",`
+      `"value": "3000"`
+    `}`
 
 **Response example**
 
+`{`
+  `"idPerson": 1,`
+  `"name": "Anastasiia",`
+  `"lastname": "Karpenko",`
+  `"birthdate": "1986/05/21",`
+  `"lifeStatus": [`
+    `{`
+      `"measure": "weight",`
+      `"value": "68"`
+    `},`
+    `{`
+      `"measure": "height",`
+      `"value": "1.74"`
+    `},`
+    `{`
+      `"measure": "steps",`
+      `"value": "3000"`
+    `},`
+    `{`
+      `"measure": "water",`
+      `"value": "8"`
+    `}`
+  `]`
+`}`
 
 ### GET/Storage/getGoals
 
@@ -127,10 +179,20 @@ Code 200
 
 Code 204
 
-**Body example**
-
-
 **Response example**
+
+`[`
+  `{`
+    `"type": "steps",`
+    `"value": 3000,`
+    `"idGoal": 1`
+  `},`
+  `{`
+    `"type": "water",`
+    `"value": 3,`
+    `"idGoal": 2`
+  `}`
+`]`
 
 
 ### PUT/Storage/updateGoal
@@ -155,29 +217,17 @@ Code 204
 
 **Body example**
 
+`{`
+  `"type": "steps",`
+  `"value": 3000,`
+  `"idGoal": 1`
+`}`
+
 
 **Response example**
 
-
-### GET/Storage/getGoals
-
-https://fathomless-journey-7209.herokuapp.com/introsde/storage/getGoals
-
-**Description**
-
-Reading all the goals
-
-**Content type**
-
-APPLICATION_JSON
-
-**Success response**
-
-Code 200
-
-**Error response**
-
-Code 204
-
-**Response example**
-
+`{`
+  `"type": "steps",`
+  `"value": 3000,`
+  `"idGoal": 1`
+`}`
