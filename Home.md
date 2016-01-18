@@ -24,4 +24,71 @@ Code 204
 
 **Response example**
 
-`{ "id": 1719, "author": "Jonathan Ive", "permalink": "http://quotesondesign.com/?p=1719", "quote": "The word design is everything and nothing. The design and the product itself are inseparable." }`
+`{
+  "picture_url": "https://scontent.cdninstagram.com/hphotos-xpa1/t51.2885-15/s640x640/sh0.08/e35/12558271_1011850325524129_642408832_n.jpg"
+}`
+
+
+### GET/Storage/getQuoteMotivation
+
+https://fathomless-journey-7209.herokuapp.com/introsde/storage/getQuoteMotivation
+
+**Description**
+
+Gets a random motivational quote. 
+
+**Success response**
+
+Code 200
+
+**Error response**
+
+Code 204
+
+**Response example**
+
+`{ "quote": "The word design is everything and nothing. The design and the product itself are inseparable." }`
+
+
+### GET/Storage/getPersonDetails
+
+https://fathomless-journey-7209.herokuapp.com/introsde/storage/getPersonDetails
+
+**Description**
+
+Getting person details 
+
+**Success response**
+
+Code 200
+
+**Error response**
+
+Code 204
+
+**Response example**
+
+
+### GET/Storage/updateHP/{idPerson}
+
+https://fathomless-journey-7209.herokuapp.com/introsde/storage/updateHP/1
+
+**Description**
+
+Updating healthprofile measures of a person (with id=1, the only one person - user of the app)
+
+**Success response**
+
+Code 200
+
+**Error response**
+
+Code 204
+
+**Response example**
+
+
+
+
+
+
